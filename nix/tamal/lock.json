@@ -1,0 +1,9 @@
+{"v":"1.5.0"
+,"i":{
+"nixpkgs":{"sn":"nixpkgs-src","kd":[1,{"ft":0,"ur":"https://releases.nixos.org/nixos/26.11/nixos-26.11.2320.ff8c1669a92f/nixexprs.tar.zst","ms":[],"ex":"tar.zst"}],"ha":{"al":0,"vl":"sha256-xnDxh/L4PLj+cYEfC4Otfi7O0VabGMHUmFxlcRqAgJc="},"fv":"nixos-26.11.2320.ff8c1669a92f","ps":[]}
+,"home-manager":{"sn":"home-manager-src","kd":[1,{"ft":0,"ur":"https://github.com/nix-community/home-manager/archive/3be7d9ff828ecc71ea5f1228ccaa235e59c510a0.tar.gz","ms":[],"ex":null}],"ha":{"al":0,"vl":"sha256-zybrwawu3muLEEEariE7Jb8cQQV/UyjmL5q3OzTJVmU="},"fv":"3be7d9ff828ecc71ea5f1228ccaa235e59c510a0","ps":[]}
+,"impermanence":{"sn":"impermanence-src","kd":[1,{"ft":0,"ur":"https://github.com/nix-community/impermanence/archive/fa627f4c8b8e92f58f58a73d99ee4e1304e64eb2.tar.gz","ms":[],"ex":null}],"ha":{"al":0,"vl":"sha256-s0TeXWG5Ci75Y/Hzon0Z7NrN/fG773Rc54/z6oPFszQ="},"fv":"fa627f4c8b8e92f58f58a73d99ee4e1304e64eb2","ps":[]}
+,"nixtamal":{"sn":"nixtamal-src","kd":[3,{"rp":"https://darcs.toastal.in.th/nixtamal/stable","ms":["https://smeder.ee/~toastal/nixtamal.darcs"],"dt":"2026-11-30T06:55:14Z","rf":[0,[0,"./darcs_context/nixtamal.txt"]],"lw":"f0069f4b85c7ca16a2736a91211e0266f8cb5c15"}],"ha":{"al":0,"vl":"sha256-Kho8zJpWC3ibaX8cbIxnKGWulMEMbBMjmd5qnR2epRQ="},"fv":"f0069f4b85c7ca16a2736a91211e0266f8cb5c15","ps":[]}
+}
+,"p":{}
+}
